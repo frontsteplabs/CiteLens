@@ -74,13 +74,13 @@ Weights are renormalized when a signal is missing. Every result shows the full b
 - **Dark mode** — full token-driven palette, five accent colors, compact/cozy density
 - **Zero config** — works out of the box in demo mode with no API keys
 - **Open data** — powered by Semantic Scholar, OpenAlex, and arXiv (all free APIs)
-- **🔭 ResearchScope integration** — every result card links to [ResearchScope](https://kishormorol.github.io/ResearchScope/) to discover more papers on the same topic
+- **🔭 ResearchScope integration** — every result card links to [ResearchScope](https://frontsteplabs.github.io/ResearchScope/) to discover more papers on the same topic
 
 ---
 
 ## Works with ResearchScope
 
-CiteLens and [ResearchScope](https://kishormorol.github.io/ResearchScope/) are companion tools:
+CiteLens and [ResearchScope](https://frontsteplabs.github.io/ResearchScope/) are companion tools:
 
 ```
 ResearchScope  ── discovers and ranks new CS/AI papers daily
@@ -369,7 +369,7 @@ MIT — free to use, fork, and deploy.
 
 <div align="center">
 
-Also check out **[🔭 ResearchScope](https://kishormorol.github.io/ResearchScope/)** — discover and rank today's CS/AI papers before you dive into their citations.
+Also check out **[🔭 ResearchScope](https://frontsteplabs.github.io/ResearchScope/)** — discover and rank today's CS/AI papers before you dive into their citations.
 
 Inspired by [scite.ai](https://scite.ai) · [Connected Papers](https://www.connectedpapers.com) · [ResearchRabbit](https://www.researchrabbit.ai)
 
