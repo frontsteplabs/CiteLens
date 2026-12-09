@@ -11,7 +11,7 @@ import io
 
 from playwright.async_api import async_playwright
 
-URL = "https://kishormorol.github.io/CiteLens/"
+URL = "https://frontsteplabs.github.io/CiteLens/"
 QUERY = "1706.03762"  # Attention Is All You Need
 OUT_PATH = Path(__file__).parent.parent / "docs" / "demo.gif"
 VIEWPORT = {"width": 1280, "height": 800}

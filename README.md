@@ -6,7 +6,7 @@
 
 Paste any paper link. Get a scored, explainable list of the most important papers citing it.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-kishormorol.github.io%2FCiteLens-4f46e5?style=for-the-badge&logo=github)](https://kishormorol.github.io/CiteLens/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-frontsteplabs.github.io%2FCiteLens-4f46e5?style=for-the-badge&logo=github)](https://frontsteplabs.github.io/CiteLens/)
 [![HF Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-live%20demo-FFD21E?style=for-the-badge)](https://huggingface.co/spaces/kishormorol/CiteLens)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -37,7 +37,7 @@ Output: Ranked list of citing papers, each scored across four dimensions:
         with a plain-English explanation for each result.
 ```
 
-👉 **[Try it live — no sign-up, no API key needed](https://kishormorol.github.io/CiteLens/)**
+👉 **[Try it live — no sign-up, no API key needed](https://frontsteplabs.github.io/CiteLens/)**
 
 ---
 
@@ -129,7 +129,7 @@ CI/CD             GitHub Actions — build, test, deploy on push to main
 
 **1. Clone**
 ```bash
-git clone https://github.com/kishormorol/CiteLens.git
+git clone https://github.com/frontsteplabs/CiteLens.git
 cd CiteLens
 ```
 
@@ -347,7 +347,7 @@ CiteLens is the only tool that gives every citing paper a **multi-signal score w
 
 ## Star history
 
-If CiteLens saves you time, **[give it a star ⭐](https://github.com/kishormorol/CiteLens)** — it helps other researchers find it.
+If CiteLens saves you time, **[give it a star ⭐](https://github.com/frontsteplabs/CiteLens)** — it helps other researchers find it.
 
 ---
 

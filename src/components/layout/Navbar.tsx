@@ -9,7 +9,7 @@ function StarButton() {
   const [count, setCount] = useState<number | null>(null)
 
   useEffect(() => {
-    fetch('https://api.github.com/repos/kishormorol/CiteLens')
+    fetch('https://api.github.com/repos/frontsteplabs/CiteLens')
       .then((r) => r.json())
       .then((d) => { if (typeof d.stargazers_count === 'number') setCount(d.stargazers_count) })
       .catch(() => {})
@@ -19,7 +19,7 @@ function StarButton() {
 
   return (
     <a
-      href="https://github.com/kishormorol/CiteLens"
+      href="https://github.com/frontsteplabs/CiteLens"
       target="_blank"
       rel="noopener noreferrer"
       className="hidden sm:flex items-center rounded-lg border border-[var(--line)] overflow-hidden text-sm transition-colors hover:border-[var(--line-2)] hover:bg-[var(--bg-2)]"

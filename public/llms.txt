@@ -11,11 +11,11 @@
 
 ## Live site
 
-https://kishormorol.github.io/CiteLens/
+https://frontsteplabs.github.io/CiteLens/
 
 ## Source code
 
-https://github.com/kishormorol/CiteLens
+https://github.com/frontsteplabs/CiteLens
 
 ## API
 
