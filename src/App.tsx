@@ -187,7 +187,7 @@ export function App() {
 
             {/* ResearchScope promo */}
             <a
-              href="https://frontsteplabs.github.io/ResearchScope/"
+              href="https://newfound-labs.github.io/ResearchScope/"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 flex items-center justify-between gap-4 rounded-2xl border border-[var(--line)] p-5 transition-colors hover:bg-[var(--bg-2)] group"
@@ -244,7 +244,7 @@ export function App() {
             <span>Privacy</span>
             <span>·</span>
             <a
-              href="https://frontsteplabs.github.io/ResearchScope/"
+              href="https://newfound-labs.github.io/ResearchScope/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:opacity-80 transition-opacity"
