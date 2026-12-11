@@ -11,11 +11,11 @@
 
 ## Live site
 
-https://frontsteplabs.github.io/CiteLens/
+https://newfound-labs.github.io/CiteLens/
 
 ## Source code
 
-https://github.com/frontsteplabs/CiteLens
+https://github.com/newfound-labs/CiteLens
 
 ## API
 

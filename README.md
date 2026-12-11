@@ -6,7 +6,7 @@
 
 Paste any paper link. Get a scored, explainable list of the most important papers citing it.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-frontsteplabs.github.io%2FCiteLens-4f46e5?style=for-the-badge&logo=github)](https://frontsteplabs.github.io/CiteLens/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-newfound--labs.github.io%2FCiteLens-4f46e5?style=for-the-badge&logo=github)](https://newfound-labs.github.io/CiteLens/)
 [![HF Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-live%20demo-FFD21E?style=for-the-badge)](https://huggingface.co/spaces/kishormorol/CiteLens)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -37,7 +37,7 @@ Output: Ranked list of citing papers, each scored across four dimensions:
         with a plain-English explanation for each result.
 ```
 
-👉 **[Try it live — no sign-up, no API key needed](https://frontsteplabs.github.io/CiteLens/)**
+👉 **[Try it live — no sign-up, no API key needed](https://newfound-labs.github.io/CiteLens/)**
 
 ---
 
@@ -74,13 +74,13 @@ Weights are renormalized when a signal is missing. Every result shows the full b
 - **Dark mode** — full token-driven palette, five accent colors, compact/cozy density
 - **Zero config** — works out of the box in demo mode with no API keys
 - **Open data** — powered by Semantic Scholar, OpenAlex, and arXiv (all free APIs)
-- **🔭 ResearchScope integration** — every result card links to [ResearchScope](https://frontsteplabs.github.io/ResearchScope/) to discover more papers on the same topic
+- **🔭 ResearchScope integration** — every result card links to [ResearchScope](https://newfound-labs.github.io/ResearchScope/) to discover more papers on the same topic
 
 ---
 
 ## Works with ResearchScope
 
-CiteLens and [ResearchScope](https://frontsteplabs.github.io/ResearchScope/) are companion tools:
+CiteLens and [ResearchScope](https://newfound-labs.github.io/ResearchScope/) are companion tools:
 
 ```
 ResearchScope  ── discovers and ranks new CS/AI papers daily
@@ -129,7 +129,7 @@ CI/CD             GitHub Actions — build, test, deploy on push to main
 
 **1. Clone**
 ```bash
-git clone https://github.com/frontsteplabs/CiteLens.git
+git clone https://github.com/newfound-labs/CiteLens.git
 cd CiteLens
 ```
 
@@ -347,7 +347,7 @@ CiteLens is the only tool that gives every citing paper a **multi-signal score w
 
 ## Star history
 
-If CiteLens saves you time, **[give it a star ⭐](https://github.com/frontsteplabs/CiteLens)** — it helps other researchers find it.
+If CiteLens saves you time, **[give it a star ⭐](https://github.com/newfound-labs/CiteLens)** — it helps other researchers find it.
 
 ---
 
@@ -369,7 +369,7 @@ MIT — free to use, fork, and deploy.
 
 <div align="center">
 
-Also check out **[🔭 ResearchScope](https://frontsteplabs.github.io/ResearchScope/)** — discover and rank today's CS/AI papers before you dive into their citations.
+Also check out **[🔭 ResearchScope](https://newfound-labs.github.io/ResearchScope/)** — discover and rank today's CS/AI papers before you dive into their citations.
 
 Inspired by [scite.ai](https://scite.ai) · [Connected Papers](https://www.connectedpapers.com) · [ResearchRabbit](https://www.researchrabbit.ai)
 

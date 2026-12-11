@@ -254,7 +254,7 @@ export function PaperFocus({ paper, rank }: PaperFocusProps) {
 
             <div className="flex items-center gap-2 flex-wrap">
               <a
-                href={`https://frontsteplabs.github.io/ResearchScope/search.html?q=${encodeURIComponent(paper.title)}`}
+                href={`https://newfound-labs.github.io/ResearchScope/search.html?q=${encodeURIComponent(paper.title)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Discover more papers like "${paper.title}" on ResearchScope`}

@@ -19,7 +19,7 @@ services:
       - key: APP_ENV
         value: production
       - key: ALLOWED_ORIGINS
-        value: https://kishormorol.github.io,https://frontsteplabs.github.io
+        value: https://kishormorol.github.io,https://newfound-labs.github.io
       - key: FALLBACK_TO_MOCK_ON_ERROR
         value: "true"
       - key: ARXIV_USER_AGENT

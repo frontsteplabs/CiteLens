@@ -11,8 +11,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.22798620
     description: "Concept DOI — always resolves to the latest release."
-repository-code: "https://github.com/frontsteplabs/CiteLens"
-url: "https://frontsteplabs.github.io/CiteLens/"
+repository-code: "https://github.com/newfound-labs/CiteLens"
+url: "https://newfound-labs.github.io/CiteLens/"
 license: MIT
 keywords:
   - academic
